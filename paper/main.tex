@@ -398,8 +398,7 @@ The research presented in this paper was supported by the European Research Coun
 Horizon Europe research and innovation programme (grant agreement No.~101041711), by the Simons Foundation as part of
 the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Heights Labs, by Convex Nexus
 Capital, by the Israel Science Foundation (grant number 2258/19), and by the Israel Science Foundation (ISF Grant
-4101/25). Computational resources were provided in part by Google Cloud through its education credits programme (credit
-530550103).
+4101/25).
 
 \section*{Declaration of competing interest}
 The author holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital.
@@ -430,7 +429,7 @@ between $1.4\sqrt n$ and $2.2\sqrt n$.
 
 \begin{center}
 \small
-\begin{tabular}{lll}
+\begin{tabular}{lp{0.5\textwidth}l}
 \toprule
 Symbol & Meaning & First used\\
 \midrule
@@ -443,20 +442,22 @@ $X_t$ & the non-backtracking walk & Section~\ref{sec:intro}\\
 $p_k(\delta)$ & probability that the walk of length $k$ is vertex-simple & Section~\ref{sec:intro}\\
 $T(G,u)$, $\tau(\delta)$ & self-intersection times from a vertex and from an edge & Section~\ref{sec:intro}\\
 $Q$ & $M/(m-1)$ & Section~\ref{sec:intro}\\
-$\varepsilon$, $C$ & a probability and the constant of Conjecture~\ref{conj:AP} & Section~\ref{sec:intro}\\
+$\varepsilon$, $C$ & a probability and the constant in the conjecture of Alon and Peres & Section~\ref{sec:intro}\\
 $\Delta$, $D$ & bounds for $M$ and for $M/m$ & Section~\ref{sec:intro}\\
 $\PP$, $\E$ & probability and expectation for the walk & Section~\ref{sec:intro}\\
 $R_d$ & number of derangements of $d$ objects & Section~\ref{sec:plans}\\
+$a$, $b$, $\sigma$, $\eta$ & two elements of $N$, a derangement of $N$, a permutation of $N$ fixing $a$ & Lemma~\ref{lem:derangement}\\
+$i$ & an index along the walk & Section~\ref{sec:plans}\\
 $\rho=(\pi_v)$, $\phi_\rho$ & a plan and its map on directed edges & Section~\ref{sec:plans}\\
 $\mu$ & uniform measure on plans & Section~\ref{sec:plans}\\
 $S$ & plans whose walk from $\delta$ is vertex-simple for $k$ steps & Section~\ref{sec:plans}\\
 $P=(x_0,\dots,x_k)$, $V(P)$ & the walk of a plan in $S$ and its vertex set & Section~\ref{sec:departures}\\
 $L$ & the maximal length of an excursion & Section~\ref{sec:departures}\\
-$(i,\beta)$, $w_\rho(i)$ & a departure and its weight & Section~\ref{sec:departures}\\
+$\beta$, $(i,\beta)$, $w_\rho(i)$ & a directed edge from $x_i$ off the walk, a departure and its weight & Section~\ref{sec:departures}\\
 $f_s=(y_{s-1},y_s)$, $r$, $l$ & excursion edges, length and return index & Section~\ref{sec:departures}\\
 $\psi$ & a plan differing from $\rho$ at one vertex & Lemma~\ref{lem:certified}\\
 $\mathcal T$, $\Phi$ & interior returns and excursion reversal & Section~\ref{sec:departures}\\
-$\tilde\rho$, $\tilde\beta$ & the reversed plan and departure & Lemma~\ref{lem:reversal}\\
+$\tilde\rho$, $\tilde\beta$ & the reversed plan and departure & Section~\ref{sec:departures}\\
 $c(\rho)$, $u(\rho)$, $B$ & certified weight, uncertified interior-return weight, mean of $c$ & Section~\ref{sec:departures}\\
 $c_0(\rho)$, $B_0$ & the same with $i\le k-L$ & Section~\ref{sec:flow}\\
 $A$, $H$ & $1+Q$ and $256Q(1+Q)n$ & Section~\ref{sec:proofs}\\

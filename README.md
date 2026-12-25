@@ -1,5 +1,7 @@
 # A birthday bound for non-backtracking walks on graphs of bounded degree ratio
 
+Zenodo: [doi:10.5281/zenodo.24189685](https://doi.org/10.5281/zenodo.24189685) (all versions).
+
 Yitzchak Shmalo
 
 Let G be a finite simple graph on n vertices with minimum degree m >= 3 and maximum degree M, and put

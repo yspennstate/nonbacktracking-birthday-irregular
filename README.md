@@ -1,5 +1,7 @@
 # A birthday bound for non-backtracking walks on graphs of bounded degree ratio
 
+Paper: [main.pdf](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24189685](https://doi.org/10.5281/zenodo.24189685) (all versions).
 
 Yitzchak Shmalo
